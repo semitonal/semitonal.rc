@@ -3,22 +3,20 @@
 
 #### Autopickup
 
-autopickup = $/?!}:
+autopickup = £?!:=/}♦
 ae := autopickup_exceptions
 ae =
 
 # Exclusions
 ae += (useless|evil)_item
-ae += dangerous_item.*scrolls? of (holy word|noise|torment)
-ae += scrolls? of (immolation|vulnerability)
-ae += potions? of (berserk rage|flight|lignification|mutation)
+ae += scrolls? of noise
 ae += wands? of flame
-ae += pieces? from Xom's chessboard
 
 # Inclusions
-ae += <unidentified.*(jewellery|magical staff)
 ae += <throwing net
-ae += <curare
+ae += <(atropa|curare|datura)
+ae += <javelin
+ae += <large rock
 ae += <figurine of a ziggurat
 ae += <manual of
 ae += <rune of Zot
@@ -64,38 +62,26 @@ end)
 add_autopickup_func(function (it, name)
   return it.stacks() or nil
 end)
-
--- Autopickup uncollected misc items
-add_autopickup_func(function (it, name)
-  if it.class(true) ~= "misc" then
-    return
-  end
-  local itname = it.name(true)
-  if not string.find(itname, "ziggurat") then
-    for inv in iter.invent_iterator:new(items.inventory()) do
-      if itname == inv.name() then
-        return false
-      end
-    end
-  end
-  return
-end)
 }
 
+autopickup_starting_ammo = true
 default_autopickup = true
 pickup_thrown = true
 assign_item_slot = forward
-pickup_menu_limit = 1
+pickup_menu_limit = 0
 drop_filter =
 drop_filter += useless_item
-auto_hide_spells = false
+drop_disables_autopickup = true
 
 #### Travel & exploration
 
 travel_delay = -1
 explore_delay = -1
 rest_delay = -1
+travel_avoid_terrain =
 explore_greedy = true
+explore_greedy_visit = 
+explore_greedy_visit += artefacts,glowing_items,stacks
 explore_stop =
 explore_stop += items,stairs,shops,altars,portals,branches,runed_doors
 explore_stop += greedy_items,greedy_pickup_smart,greedy_visited_item_stack
@@ -104,6 +90,9 @@ travel_key_stop = true
 travel_one_unsafe_move = false
 auto_exclude =
 auto_exclude += oklob,statue,roxanne,lightning spire
+auto_exclude += scrub nettle,starflower,strange machine
+travel_open_doors = approach
+longwalk_range = 15
 
 #### Resting
 
@@ -112,17 +101,16 @@ runrest_ignore_monster =
 runrest_ignore_monster += ^butterfly$:1
 runrest_ignore_monster += ^wandering mushroom$:1
 rest_wait_both = true
-rest_wait_ancestor = false
+rest_wait_ignore_mp = false
+rest_wait_ancestor = true
 rest_wait_percent = 100
 explore_auto_rest = false
-travel_open_doors = approach
+explore_auto_rest_status =
 
 #### Interface & commands
 
 default_manual_training = true
-autopickup_starting_ammo = true
 auto_switch = false
-travel_open_doors = true
 easy_unequip = true
 equip_unequip = true
 jewellery_prompt = true
@@ -130,31 +118,39 @@ easy_confirm = none
 simple_targeting = true
 force_spell_targeter = all
 force_ability_targeter = all
+force_scroll_targeter = all
+show_invis_targeter = true
 allow_self_target = no
-easy_quit_item_prompts = false
-easy_exit_menu = false
+prompt_menu = false
 ability_menu = false
+spell_menu = false
 easy_floor_use = true
-sort_menus = true:equipped,identified,basename,art,ego,glowing,qualname,slot
+sort_menus = true:equipped,charged,identified,usefulness,art,ego,glowing,basename,qualname,slot
 autofight_stop = 0
 autofight_warning = 0
-autofight_throw = false
-autofight_throw_nomove = false
+autofight_fires = false
+autofight_nomove_fires = false
 autofight_fire_stop = false
-autofight_caught = true
+autofight_caught = false
 autofight_wait = true
 autofight_prompt_range = false
+autofight_stampede = false
 fail_severity_to_confirm = 0
 easy_door = false
-warn_hatches = false
+warn_hatches = true
+warn_contam_cost = true
 enable_recast_spell = false
 regex_search = false
 autopickup_search = false
 bad_item_prompt = false
+auto_hide_spells = false
+menu_arrow_control = true
+single_column_item_menus = true
+show_paged_inventory = false
 fire_items_start = a
 fire_order = launcher,throwing,inscribed
-fail_severity_to_quiver = -1
-launcher_autoquiver = false
+launcher_autoquiver = true
+quiver_menu_focus = false
 
 #### Messages & display
 
@@ -162,7 +158,7 @@ hp_warning = 50
 mp_warning = 0
 hp_colour = 100:green,99:lightgray,75:yellow,50:lightred,25:red
 mp_colour = 100:green,99:lightgray,75:yellow,50:lightred,25:red
-stat_colour -= 3:red
+stat_colour =
 status_caption_colour = brown
 enemy_hp_colour = green green brown brown magenta red
 clear_messages = false
@@ -177,38 +173,53 @@ mlist_min_height = 4
 mlist_allow_alternate_layout = false
 monster_item_view_coordinates = false
 monster_item_view_features =
-monster_item_view_features += stair,trap
+monster_item_view_features += stair,trap,runelight
+msg_min_height = 7
+msg_max_height = 10
 messages_at_top = false
 msg_condense_repeats = false
 msg_condense_short = false
 show_travel_trail = false
 skill_focus = false
-default_show_all_skills = false
+default_show_all_skills = true
+monster_list_colour =
+monster_list_colour += friendly:green, neutral:brown, good_neutral:brown
+monster_list_colour += trivial:darkgrey, easy:lightgrey, tough:yellow
+monster_list_colour += nasty:lightred, unusual:lightmagenta
 view_delay = 600
 use_animations =
-use_animations += beam,range
+use_animations += beam,range,monster_in_sight,pickup,branch_entry
+alt_shatter_animation = false
 darken_beyond_range = true
+show_blood = true
+food_snacking_frequency = 0
+fountain_line_frequency = 0
 cloud_status = true
 always_show_zot = false
+always_show_gems = false
+more_gem_info = true
+show_resist_percent = false
+always_show_doom_contam = true
 tile_display_mode = hybrid
 bold_brightens_foreground = true
 
 #### Character dump & notes
 
-dump_kill_places = single
 dump_on_save = true
+dump_kill_places = single
 dump_item_origins = none
 dump_item_origin_price = -1
 dump_message_count = 30
-dump_order  = header,hiscore,stats,misc,inventory
+dump_order =
+dump_order += header,hiscore,stats,misc,apostles,inventory
 dump_order += skills,spells,overview,mutations,messages,screenshot
-dump_order += monlist,notes,action_counts
-dump_order += vaults,turns_by_place,kills_by_place
+dump_order += monlist,notes,screenshots,action_counts,
+dump_order += skill_gains,xp_by_form,turns_by_place,kills_by_place,vaults
 note_items =
-note_items += of Zot,experience,acquirement
-note_items += of resistance,Archmagi,crystal plate armour,dragon scales
+note_items += acquirement, experience, gem, of Zot
 note_monsters =
-note_monsters += orb of fire,ancient lich,dead lich
+note_monsters += orb of fire,orb of winter,orb of entropy
+note_monsters += ancient lich,dread lich
 note_hp_percent = 10
 note_all_skill_levels = true
 note_xom_effects = true
@@ -256,7 +267,7 @@ bindkey = [9] CMD_NO_CMD_DEFAULT
 bindkey = [0] CMD_NO_CMD_DEFAULT
 
 # Wizmode
-bindkey = [&] CMD_NO_CMD_DEFAULT
+# bindkey = [&] CMD_NO_CMD_DEFAULT
 
 # Targeting
 bindkey = [\] CMD_TARGET_OBJ_CYCLE_FORWARD
@@ -282,8 +293,7 @@ macros += M 9 zMf
 macros += M 0 taf
 macros += M z ===force_cast_spell
 macros += M Z ===force_cast_spell
-: if you.race() == "Naga" or you.race():find("Draconian")
-:    or you.race() == "Palentonga" then
+: if you.race() == "Naga" or you.race():find("Draconian") then
 macros += M ` aff
 : else
 macros += M ` \{32}
@@ -296,91 +306,91 @@ display_char = wall:x2592
 display_char = permawall:x2593
 display_char = wall_magic:x2591
 cset_unicode = item_gold:xa3
-cset_unicode = cloud:#
-cset_unicode = cloud_weak:xa7
-cset_unicode = cloud_fading:x263c
+# cset_unicode = cloud:#
+# cset_unicode = cloud_weak:xa7
+# cset_unicode = cloud_fading:x263c
 feature = (closed|runed|sealed) door {+,,}
 
 mon := mon_glyph
 mon =
 
 # Humans (moved away from 'a')
-mon += imperial myrmidon:red g
-mon += servant of whispers:green g
-mon += ragged hierophant:magenta g
+# mon += imperial myrmidon:red g
+# mon += servant of whispers:green g
+# mon += ragged hierophant:magenta g
 
 # Canines
-mon += hog:lightred h
-mon += hell hog:lightmagenta h
+# mon += hog:lightred h
+# mon += hell hog:lightmagenta h
 
 # Boggarts
-mon += boggart:magenta i
+# mon += boggart:magenta i
 
 # Drakes (moved away from 'k')
-mon += swamp drake:brown l
-mon += rime drake:lightblue l
-mon += wind drake:white l
-mon += lindwurm:lightcyan l
-mon += death drake:lightgrey l
-mon += skyshark:lightmagenta l
+# mon += swamp drake:brown l
+# mon += rime drake:lightblue l
+# mon += wind drake:white l
+# mon += lindwurm:lightcyan l
+# mon += death drake:lightgrey l
+# mon += skyshark:lightmagenta l
 
 # Arachnids
-mon += emperor scorpion:lightgreen s
+# mon += emperor scorpion:lightgreen s
 
 # Flying insects
-mon += queen bee:lightgreen y
+# mon += queen bee:lightgreen y
 
 # Insects
-mon += formicid:cyan B
-mon += demonic crawler:green B
-mon += entropy weaver:yellow B
-mon += pharaoh ant:lightcyan B
+# mon += formicid:cyan B
+# mon += demonic crawler:green B
+# mon += entropy weaver:yellow B
+# mon += pharaoh ant:lightcyan B
 
 # Giants
-mon += titan:magenta C
-mon += tainted leviathan:lightmagenta C
+# mon += titan:magenta C
+# mon += tainted leviathan:lightmagenta C
 
 # Frogs
-mon += goliath frog:lightcyan F
-mon += barachi:lightgrey F
+# mon += goliath frog:lightcyan F
+# mon += barachi:lightgrey F
 
 # Eyes
-mon += eye of devastation:brown G
-mon += golden eye:yellow G
+# mon += eye of devastation:brown G
+# mon += golden eye:yellow G
 
 # Liches
-mon += ancient lich:magenta L
+# mon += ancient lich:magenta L
 
 # Mummies
-mon += royal mummy:lightmagenta M
+# mon += royal mummy:lightmagenta M
 
 # Animated creatures and items
-mon += dancing weapon:red 7
-mon += spectral weapon:yellow 7
-mon += animated armour:cyan 7
-mon += guardian golem:lightgreen 7
-mon += spellforged servitor:magenta 7
-mon += walking earthen tome:brown 7
-mon += walking crystal tome:green 7
-mon += walking divine tome:white 7
-mon += walking frostbound tome:lightblue 7
+# mon += dancing weapon:red 7
+# mon += spectral weapon:yellow 7
+# mon += animated armour:cyan 7
+# mon += guardian golem:lightgreen 7
+# mon += spellforged servitor:magenta 7
+# mon += walking earthen tome:brown 7
+# mon += walking crystal tome:green 7
+# mon += walking divine tome:white 7
+# mon += walking frostbound tome:lightblue 7
 
 # Golems and gargoyles
-mon += peacekeeper:lightgreen 9
-mon += war gargoyle:lightmagenta 9
-mon += molten gargoyle:yellow 9
+# mon += peacekeeper:lightgreen 9
+# mon += war gargoyle:lightmagenta 9
+# mon += molten gargoyle:yellow 9
 
 # Temporary statues
-mon += pillar of salt:white 8
-mon += block of ice:white 8
-mon += lightning spire:lightcyan 8
+# mon += pillar of salt:white 8
+# mon += block of ice:white 8
+# mon += lightning spire:lightcyan 8
 
 # Uniques
-mon += Donald:green
-mon += Louise:blue
-mon += Frederick:lightmagenta
-mon += Polyphemus:white
-mon += Antaeus:lightcyan
+# mon += Donald:green
+# mon += Louise:blue
+# mon += Frederick:lightmagenta
+# mon += Polyphemus:white
+# mon += Antaeus:lightcyan
 
 show_player_species = true
 
@@ -401,7 +411,6 @@ item += unidentified.*manual:white
 item += useless_item.*(potion|scroll):darkgrey
 
 #### Messages
-# TODO: recheck all of this
 
 ignore := runrest_ignore_message
 ignore =
@@ -612,7 +621,6 @@ more += god:
 : end
 
 #### Message colours
-# TODO: recheck all of this
 
 $danger   := lightred
 $warning  := yellow
@@ -624,7 +632,7 @@ menu := menu_colour
 menu =
 
 # Multi-turn
-channel.multiturn = mute
+# channel.multiturn = mute
 
 # Allies
 msc += mute:returns to your side
@@ -755,7 +763,6 @@ menu += lightblue:^unidentified .*armour.*(embroidered|shiny|dyed)
 menu += yellow:potions? of (haste|heal wounds)
 
 #### Spell slots
-# TODO: recheck all of this
 
 # Utility spells
 spell_slot += Dispel Undead:q
@@ -872,3 +879,10 @@ ability_slot += Evoke Berserk:K
 ability_slot += Evoke Invisibility:j
 ability_slot += Begin Untransformation:t
 ability_slot += End Transformation:T
+
+# To redo:
+# runrest_ignore_message, runrest_stop_message, interrupt_delay
+# spell_slot, consumable_shortcut, ability_slot, confirm_action
+# unusual_monster_items, force_more_message, flash_screen_message
+# monster_alert, menu_colour, message_colour, note_items, note_monsters
+# mon_glyph, item_glyph
