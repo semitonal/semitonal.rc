@@ -632,7 +632,7 @@ menu := menu_colour
 menu =
 
 # Multi-turn
-# channel.multiturn = mute
+channel.multiturn = mute
 
 # Allies
 msc += mute:returns to your side
