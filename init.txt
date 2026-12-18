@@ -199,7 +199,7 @@ always_show_zot = false
 always_show_gems = false
 more_gem_info = true
 show_resist_percent = false
-always_show_doom_contam = true
+always_show_doom_contam = false
 tile_display_mode = hybrid
 bold_brightens_foreground = true
 
