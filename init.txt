@@ -91,7 +91,7 @@ travel_one_unsafe_move = false
 auto_exclude =
 auto_exclude += oklob,statue,roxanne,lightning spire
 auto_exclude += scrub nettle,starflower,strange machine
-travel_open_doors = approach
+travel_open_doors = open
 longwalk_range = 15
 
 #### Resting
