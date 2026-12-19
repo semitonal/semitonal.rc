@@ -125,7 +125,7 @@ prompt_menu = false
 ability_menu = false
 spell_menu = false
 easy_floor_use = true
-sort_menus = true:equipped,charged,identified,usefulness,art,ego,glowing,basename,qualname,slot
+sort_menus = true:equipped,charged,identified,art,ego,glowing,basename,qualname,slot
 autofight_stop = 0
 autofight_warning = 0
 autofight_fires = false
@@ -347,8 +347,8 @@ mon =
 # mon += pharaoh ant:lightcyan B
 
 # Giants
-# mon += titan:magenta C
-# mon += tainted leviathan:lightmagenta C
+mon += titan:magenta C
+mon += tainted leviathan:lightmagenta C
 
 # Frogs
 # mon += goliath frog:lightcyan F
@@ -390,7 +390,7 @@ mon =
 # mon += Louise:blue
 # mon += Frederick:lightmagenta
 # mon += Polyphemus:white
-# mon += Antaeus:lightcyan
+mon += Antaeus:lightcyan
 
 show_player_species = true
 
