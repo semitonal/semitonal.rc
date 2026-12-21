@@ -362,9 +362,9 @@ mon += golden eye:yellow G
 mon += hog:lightred h
 mon += hell hog:lightmagenta h
 mon += Natasha:magenta h
-mon += grizzly bear:blue h
+mon += black bear:blue h
 mon += polar bear:lightblue h
-mon += sewage soverign:green h
+mon += sewage sovereign:green h
 mon += howler monkey:lightgreen h
 # 'H' - hybrids
 # 'i' - spriggans and boggarts
