@@ -367,6 +367,10 @@ mon += polar bear:lightblue h
 mon += sewage sovereign:green h
 mon += howler monkey:lightgreen h
 # 'H' - hybrids
+mon += manticore:red H
+mon += sphinx marauder:lightgreen H
+mon += guardian sphinx:lightgrey H
+mon += hippogriff:yellow H
 # 'i' - spriggans and boggarts
 mon += boggart:magenta i
 # 'j' - unused
