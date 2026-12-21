@@ -314,83 +314,170 @@ feature = (closed|runed|sealed) door {+,,}
 mon := mon_glyph
 mon =
 
-# Humans (moved away from 'a')
-# mon += imperial myrmidon:red g
-# mon += servant of whispers:green g
-# mon += ragged hierophant:magenta g
-
-# Canines
-# mon += hog:lightred h
-# mon += hell hog:lightmagenta h
-
-# Boggarts
-# mon += boggart:magenta i
-
-# Drakes (moved away from 'k')
-# mon += swamp drake:brown l
-# mon += rime drake:lightblue l
-# mon += wind drake:white l
-# mon += lindwurm:lightcyan l
-# mon += death drake:lightgrey l
-# mon += skyshark:lightmagenta l
-
-# Arachnids
-# mon += emperor scorpion:lightgreen s
-
-# Flying insects
-# mon += queen bee:lightgreen y
-
-# Insects
-# mon += formicid:cyan B
-# mon += demonic crawler:green B
-# mon += entropy weaver:yellow B
-# mon += pharaoh ant:lightcyan B
-
-# Giants
+# 'a' - unused
+# 'A' - angels
+# 'b' - bats
+# 'B' - insects
+mon += formicid:lightgreen B
+mon += assassin centipede:lightcyan B
+mon += demonic crawler:green B
+mon += entropy weaver:yellow B
+mon += pharaoh ant:lightmagenta B
+# 'c' - centaurs
+# 'C' - giants
 mon += titan:magenta C
 mon += tainted leviathan:lightmagenta C
-
-# Frogs
-# mon += goliath frog:lightcyan F
-# mon += barachi:lightgrey F
-
-# Eyes
-# mon += eye of devastation:brown G
-# mon += golden eye:yellow G
-
-# Liches
-# mon += ancient lich:magenta L
-
-# Mummies
-# mon += royal mummy:lightmagenta M
-
-# Animated creatures and items
-# mon += dancing weapon:red 7
-# mon += spectral weapon:yellow 7
-# mon += animated armour:cyan 7
-# mon += guardian golem:lightgreen 7
-# mon += spellforged servitor:magenta 7
-# mon += walking earthen tome:brown 7
-# mon += walking crystal tome:green 7
-# mon += walking divine tome:white 7
-# mon += walking frostbound tome:lightblue 7
-
-# Golems and gargoyles
-# mon += peacekeeper:lightgreen 9
-# mon += war gargoyle:lightmagenta 9
-# mon += molten gargoyle:yellow 9
-
-# Temporary statues
-# mon += pillar of salt:white 8
-# mon += block of ice:white 8
-# mon += lightning spire:lightcyan 8
-
-# Uniques
-# mon += Donald:green
-# mon += Louise:blue
-# mon += Frederick:lightmagenta
-# mon += Polyphemus:white
-mon += Antaeus:lightcyan
+mon += Antaeus:lightcyan C
+# 'd' - draconians
+# 'D' - dragons
+# 'e' - elves
+mon += deep elf annihilator:lightblue x0259
+mon += deep elf blademaster:lightcyan x0259
+mon += deep elf death mage:white x0259
+mon += deep elf demonologist:yellow x0259
+mon += deep elf elementalist:lightred x0259
+mon += deep elf high priest:lightgreen x0259
+mon += deep elf master archer:lightgrey x0259
+mon += deep elf sorcerer:lightmagenta x0259
+mon += Fannar:blue x0259
+mon += deep elf knight:lightblue e
+mon += deep elf pyromancer:lightred e
+# 'E' - elementals
+mon += earth elemental:brown E
+mon += elemental wellspring:lightblue E
+mon += fire elemental:red E
+mon += iron elemental:cyan E
+mon += quicksilver elemental:lightcyan E
+mon += water elemental:blue E
+mon += air elemental:white E
+# 'f' - mobile plants
+# 'F' - frogs and barachi
+mon += goliath frog:lightcyan F
+mon += barachi:lightgrey F
+# 'g' - goblins
+# 'G' - eyes
+mon += eye of devastation:brown G
+mon += golden eye:yellow G
+# 'h' - small quadrupeds
+mon += hog:lightred h
+mon += hell hog:lightmagenta h
+mon += Natasha:magenta h
+mon += grizzly bear:blue h
+mon += polar bear:lightblue h
+mon += sewage soverign:green h
+mon += howler monkey:lightgreen h
+# 'H' - hybrids
+# 'i' - spriggans and boggarts
+mon += boggart:magenta i
+# 'j' - unused
+# 'J' - jellies
+mon += endoplasm:lightgrey J
+mon += jelly:lightred J
+mon += nascent plasmodium:blue J
+mon += slime creature:green x0134
+# 'k' - drakes
+# 'K' - kobolds
+# 'l' - lizards
+# 'L' - liches
+# 'm' - merfolk
+# 'M' - mummies
+mon += royal mummy:lightmagenta M
+# 'n' - corporeal undead
+mon += wight:green n
+mon += bloated husk:yellow n
+mon += bog body:lightblue n
+mon += cognitogaunt:magenta n
+mon += curse toe:lightgreen n
+mon += ghoul:red n
+mon += necrophage:lightgrey n
+mon += searing wretch:fire n
+# 'N' - nagas
+# 'o' - orcs
+# 'O' - ogres
+# 'p' - humanoids
+# 'P' - immobile plants
+# 'q' - classed draconians
+# 'Q' - tengu
+mon += Sojobo:magenta Q
+# 'r' - rodents
+# 'R' - spirits
+mon += dryad:lightgreen R
+mon += eleionoma:green R
+mon += water nymph:magenta R
+mon += djinni:magenta R
+# 's' - arachnids
+mon += emperor scorpion:lightgreen s
+# 'S' - snakes
+# 't' - crabs and turtles
+# 'T' - trolls
+# 'u' - ugly things
+# 'U' - unused
+# 'v' - vortices
+# 'V' - vampires
+# 'w' - worms
+# 'W' - incorporeal undead
+mon += poltergeist:green W
+mon += polterguardian:green W
+mon += bes kemwar:brown W
+# 'x' - small abominations and octopodes
+# 'X' - large abominatoins and kraken
+# 'y' - flying insects
+mon += queen bee:lightgreen y
+mon += ghost moth:magenta y
+mon += moth of wrath:lightred y
+mon += sun moth:lightmagenta y
+# 'Y' - large quadrupeds
+mon += sky beast:lightmagenta Y
+# 'z' - skeletons
+# 'Z' - derived undead
+# '1', '2', '3', '4', '5' - demons
+# '6' - demonspawn
+# '7' - animated creatures and items
+mon += dancing weapon:red 7
+mon += rending blade:yellow 7
+mon += spectral weapon:cyan 7
+mon += armour echo:lightcyan green 7
+mon += walking earthen tome:brown 7
+mon += walking crystal tome:green 7
+mon += walking divine tome:white 7
+mon += walking frostbound tome:lightblue 7
+mon += walking alembic:lightgreen 7
+mon += undying armoury:lightmagenta 7
+# '8' - statues
+mon += diamond obelisk:white 8
+mon += ice statue:lightblue 8
+mon += mannequin:green 8
+mon += obsidian statue:magenta 8
+mon += orange crystal statue:lightred 8
+mon += Roxanne:blue 8
+mon += statue:lightgrey 8
+mon += training dummy:lightgrey 8
+# '9' - golems and walking constructs 
+mon += crystal guardian:green 9
+mon += electric golem:lightcyan 9
+mon += golem:lightgrey 9
+mon += iron golem:cyan 9
+mon += platinum paragon:white 9
+mon += undertaker:lightgrey 9
+mon += ushabti:brown 9
+mon += rusted inspector:lightgreen 9
+mon += nargun:blue 9
+mon += Vv:magenta 9
+mon += saltling:white x1F718
+# '♃' - gargoyles and flying constructs
+mon += monarch bomb:lightred x2643
+mon += spellspark servitor:magenta x2643
+mon += gargoyle:lightgrey x2643
+mon += war gargoyle:lightcyan x2643
+mon += molten gargoyle:yellow x2643
+# '&' - demon lords
+# '*' - exploders
+# ';' - fish
+mon += marrowcuda:lightblue ;
+mon += roaming sludgefish:lightmagenta ;
+mon += rock fish:brown ;
+mon += skyshark:white ;
+# '@' - unique humanoids (to do)
 
 show_player_species = true
 
