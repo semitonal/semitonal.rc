@@ -387,7 +387,6 @@ mon += slime creature:green x0134
 # 'M' - mummies
 mon += royal mummy:lightmagenta M
 # 'n' - corporeal undead
-mon += wight:green n
 mon += bloated husk:yellow n
 mon += bog body:lightblue n
 mon += cognitogaunt:magenta n
@@ -433,47 +432,48 @@ mon += sun moth:lightmagenta y
 # 'Y' - large quadrupeds
 mon += sky beast:lightmagenta Y
 # 'z' - skeletons
+mon += wight:green z
 # 'Z' - derived undead
 # '1', '2', '3', '4', '5' - demons
 # '6' - demonspawn
-# '7' - animated creatures and items
-mon += dancing weapon:red 7
-mon += rending blade:yellow 7
-mon += spectral weapon:cyan 7
-mon += armour echo:lightcyan green 7
-mon += walking earthen tome:brown 7
-mon += walking crystal tome:green 7
-mon += walking divine tome:white 7
-mon += walking frostbound tome:lightblue 7
-mon += walking alembic:lightgreen 7
-mon += undying armoury:lightmagenta 7
-# '8' - statues
-mon += diamond obelisk:white 8
-mon += ice statue:lightblue 8
-mon += mannequin:green 8
-mon += obsidian statue:magenta 8
-mon += orange crystal statue:lightred 8
-mon += Roxanne:blue 8
-mon += statue:lightgrey 8
-mon += training dummy:lightgrey 8
-# '9' - golems and walking constructs 
-mon += crystal guardian:green 9
-mon += electric golem:lightcyan 9
-mon += golem:lightgrey 9
-mon += iron golem:cyan 9
-mon += platinum paragon:white 9
-mon += undertaker:lightgrey 9
-mon += ushabti:brown 9
-mon += rusted inspector:lightgreen 9
-mon += nargun:blue 9
-mon += Vv:magenta 9
+# '7' - statues
+mon += diamond obelisk:white 7
+mon += ice statue:lightblue 7
+mon += mannequin:green 7
+mon += obsidian statue:magenta 7
+mon += orange crystal statue:lightred 7
+mon += Roxanne:blue 7
+mon += statue:lightgrey 7
+mon += training dummy:lightgrey 7
+# '8' - golems and walking constructs
+mon += crystal guardian:green 8
+mon += electric golem:lightcyan 8
+mon += golem:lightgrey 8
+mon += iron golem:cyan 8
+mon += platinum paragon:white 8
+mon += undertaker:lightgrey 8
+mon += ushabti:brown 8
+mon += rusted inspector:lightgreen 8
+mon += nargun:blue 8
+mon += Vv:magenta 8
 mon += saltling:white x1F718
-# '♃' - gargoyles and flying constructs
-mon += monarch bomb:lightred x2643
-mon += spellspark servitor:magenta x2643
-mon += gargoyle:lightgrey x2643
-mon += war gargoyle:lightcyan x2643
-mon += molten gargoyle:yellow x2643
+# '9' - gargoyles and flying constructs
+mon += monarch bomb:lightred 9
+mon += spellspark servitor:magenta 9
+mon += gargoyle:lightgrey 9
+mon += war gargoyle:lightcyan 9
+mon += molten gargoyle:yellow 9
+# '¬' - animated creatures and items
+mon += dancing weapon:red ¬
+mon += rending blade:yellow ¬
+mon += spectral weapon:cyan ¬
+mon += armour echo:lightcyan green ¬
+mon += walking earthen tome:brown ¬
+mon += walking crystal tome:green ¬
+mon += walking divine tome:white ¬
+mon += walking frostbound tome:lightblue ¬
+mon += walking alembic:lightgreen ¬
+mon += undying armoury:lightmagenta ¬
 # '&' - demon lords
 # '*' - exploders
 # ';' - fish
