@@ -361,6 +361,7 @@ mon += golden eye:yellow G
 # 'h' - small quadrupeds
 mon += hog:lightred h
 mon += hell hog:lightmagenta h
+mon += felid:magenta h
 mon += Natasha:magenta h
 mon += black bear:blue h
 mon += polar bear:lightblue h
