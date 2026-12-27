@@ -1003,6 +1003,7 @@ spell_slot += Summon Horrible Things:xcv
 spell_slot += Apportation:e
 # Level 2
 spell_slot += Blink:b
+spell_slot += Grave Claw:q
 spell_slot += Sublimation of Blood:j
 # Level 3 
 spell_slot += Ozocubu's Armour:a
@@ -1011,15 +1012,15 @@ spell_slot += Swiftness:s
 # Level 4
 spell_slot += Animate Dead:f
 spell_slot += Cause Fear:Q
-spell_slot += Dispel Undead:q
-spell_slot += Leda's Liquefaction:g
+spell_slot += Dispel Undead:w
+spell_slot += Leda's Liquefaction:h
 spell_slot += Martyr's Knell:A
-spell_slot += Passage of Golubria:w
+spell_slot += Passage of Golubria:g
 # Level 5
 spell_slot += Alistair's Intoxication:W
 spell_slot += Metabolic Englaciation:E
 spell_slot += Nazja's Percussive Tempering:t
-spell_slot += Silence:G
+spell_slot += Silence:H
 spell_slot += Yara's Violent Unravelling:r
 # Level 6
 spell_slot += Death Channel:F
@@ -1028,17 +1029,18 @@ spell_slot += Forge Phalanx Beetle:S
 # Level 7
 spell_slot += Manifold Assault:m
 # Level 8
-spell_slot += Borgnjor's Revivification:K
+spell_slot += Borgnjor's Revivification:k
 spell_slot += Discord:R
 spell_slot += Disjunction:D
 spell_slot += Maxwell's Capacitive Coupling:M
 # Level 9
-spell_slot += Death's Door:L
+spell_slot += Death's Door:l
+spell_slot += Dragon's Call:G
 spell_slot += Platinum Paragon:T
 
 # Default letters
 spell_slot += .*:yuiopYUIOP
-# Reserved letters: hHJklBN
+# Reserved letters: JKLBN
 
 # Abilities
 ability_slot += Evoke Blink:B
