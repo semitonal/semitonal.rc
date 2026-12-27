@@ -855,114 +855,190 @@ menu += yellow:potions? of (haste|heal wounds)
 
 #### Spell slots
 
-# Utility spells
-spell_slot += Dispel Undead:q
-spell_slot += Cause Fear:Q
-spell_slot += Alistair's Intoxication:Q
-spell_slot += Discord:Q
-spell_slot += Passage of Golubria:w
-spell_slot += Apportation:e
-spell_slot += Metabolic Englaciation:T
-spell_slot += Ozocubu's Armour:a
-spell_slot += Swiftness:s
-spell_slot += Silence:G
-spell_slot += Disjunction:H
-spell_slot += Invisibility:j
-spell_slot += Death's Door:J
-spell_slot += Borgnjor's Revivification:L
-spell_slot += Blink:b
-spell_slot += Sublimation of Blood:n
-spell_slot += Passwall:N
-spell_slot += Necromutation:M
-spell_slot += Death Channel:ZXC
-spell_slot += Simulacrum:ZXC
-spell_slot += Exruciating Wounds:ZXC
-spell_slot += Dispersal:ZXC
-spell_slot += Leda's Liquefaction:ZXC
 
-# Summons
-spell_slot += Summon Small Mammal:zxc
-spell_slot += Call Imp:zxc
-spell_slot += Call Canine Familiar:zxcv
-spell_slot += Summon Ice Beast:zxcv
-spell_slot += Summon Guardian Golem:ZX
-spell_slot += Summon Lightning Spire:ZX
-spell_slot += Summon Forest:ZXC
-spell_slot += Monstrous Menagerie:ZXC
-spell_slot += Summon Mana Viper:xcv
-spell_slot += Summon Hydra:xcv
-spell_slot += Haunt:xcv
-spell_slot += Spellforged Servitor:XCV
-spell_slot += Malign Gateway:XCV
-spell_slot += Summon Horrible Things:XCV
-spell_slot += Dragon's Call:XCV
+#### Spell slots
 
-# Low-level spells
-spell_slot += Freeze:z
-spell_slot += Magic Dart:z
-spell_slot += Foxfire:z
-spell_slot += Pain:z
-spell_slot += Shock:z
-spell_slot += Sandblast:z
-spell_slot += Sting:z
-spell_slot += Ensorcelled Hibernation:z
-spell_slot += Searing Ray:zxc
-spell_slot += Scorch:zxc
-spell_slot += Portal Projectile:zxc
+# Targeted combat spells
+# Level 1
+spell_slot += Freeze:zxc
+spell_slot += Ice Thorns:zxc
+spell_slot += Kinetic Grapnel:zxc
+spell_slot += Kiss of Death:zxc
+spell_slot += Magic Dart:zxc
+spell_slot += Poisonous Vapours:zxc
+spell_slot += Sandblast:zxc
+spell_slot += Shock:zxc
 spell_slot += Slow:zxc
+spell_slot += Soul Splinter:zxc
+# Level 2
+spell_slot += Ensorcelled Hibernation:zxc
+spell_slot += Grave Claw:zxc
+spell_slot += Lesser Beckoning:zxc
+spell_slot += Mercury Arrow:zxc
+spell_slot += Momentum Strike:zxc
+spell_slot += Searing Ray:zxc
+spell_slot += Sirocco:zxc
+# Level 3
 spell_slot += Inner Flame:zxc
+spell_slot += Maxwell's Portable Piledriver:zxc
+spell_slot += Mephitic Cloud:zxc
+spell_slot += Stone Arrow:zxc
 spell_slot += Teleport Other:zxc
 spell_slot += Tukima's Dance:zxc
-spell_slot += Poisonous Vapours:zxc
-spell_slot += Corona:Z
-spell_slot += Animate Skeleton:Z
-spell_slot += Corpse Rot:Z
-spell_slot += Confusing Touch:ZX
-spell_slot += Conjure Flame:ZX
-
-# Mid-level spells
-spell_slot += Stone Arrow:zxcv
-spell_slot += Dazzling Spray:zxcv
-spell_slot += Iskenderun's Mystic Blast:zxcv
-spell_slot += Flame Wave:zxcv
-spell_slot += Sticky Flame:zxcv
-spell_slot += Hailstorm:zxcv
+spell_slot += Vampiric Draining:zxc
+# Level 4
 spell_slot += Airstrike:zxcv
-spell_slot += Agony:zxcv
+spell_slot += Brom's Barrelling Boulder:zxcv
+spell_slot += Cigotuvi's Putrefaction:zxcv
+spell_slot += Dimensional Bullseye:zxcv
+spell_slot += Fulminant Prism:zxcv
 spell_slot += Petrify:zxcv
-spell_slot += Vampiric Draining:zxcv
-spell_slot += Spectral Weapon:zxcv
-spell_slot += Gell's Gravitas:zxcv
-spell_slot += Mephitic Cloud:cC
-spell_slot += Wereblood:ZX
-spell_slot += Static Discharge:ZX
-spell_slot += Fulminant Prism:ZX
-spell_slot += Ignite Poison:ZX
-spell_slot += Battlesphere:XC
-spell_slot += Lee's Rapid Deconstruction:XC
-spell_slot += Freezing Cloud:XC
-spell_slot += Ozocubu's Refrigeration:XC
-spell_slot += Animate Dead:XC
-spell_slot += Olgreb's Toxic Radiance:XC
-spell_slot += Irradiate:XC
-
-# High-level spells
-spell_slot += Plasma Beam:xcv
-spell_slot += Fireball:xcv
-spell_slot += Iron Shot:xcv
+spell_slot += Sticky Flame:zxcv
+spell_slot += Vhi's Electric Charge:zxcv
+# Level 5
+spell_slot += Arcjolt:zxcv
+spell_slot += Borgnjor's Vile Clutch:zxcv
+spell_slot += Curse of Agony:zxcv
+spell_slot += Fireball:zxcv
+spell_slot += Freezing Cloud:zxcv
+spell_slot += Hoarfrost Cannonade:zxcv
+spell_slot += Lee's Rapid Deconstruction:zxcv
+# Level 6
+spell_slot += Bombard:zxcv
+spell_slot += Gell's Gavotte:zxcv
+spell_slot += Sculpt Simulacrum:zxcv
+# Level 7
+spell_slot += Enfeeble:xcv
+spell_slot += Haunt:xcv
+spell_slot += Hellfire Mortar:xcv
+spell_slot += Magnavolt:xcv
 spell_slot += Orb of Destruction:xcv
+spell_slot += Rimeblight:xcv
+spell_slot += Splinterfrost Shell:xcv
+# Level 8
+spell_slot += Infestation:xcv
 spell_slot += Lehudib's Crystal Spear:xcv
-spell_slot += Starburst:XCV
-spell_slot += Conjure Ball Lightning:XCV
+# Level 9
+spell_slot += Fire Storm:xcv
+
+# Untargeted combat spells
+# Level 1
+spell_slot += Foxfire:ZXC
+# Level 2
+spell_slot += Jinxbite:ZXC
+spell_slot += Scorch:ZXC
+# Level 3
+spell_slot += Confusing Touch:ZXC
+spell_slot += Dragon Veins:ZXC
+spell_slot += Frozen Ramparts:ZXC
+spell_slot += Fugue of the Fallen:ZXC
+spell_slot += Gloom:ZXC
+spell_slot += Hailstorm:ZXC
+spell_slot += Static Discharge:ZXC
+spell_slot += Sigil of Binding:ZXC
+spell_slot += Volatile Blastmotes:ZXC
+# Level 4
+spell_slot += Anguish:ZXCV
+spell_slot += Flame Wave:ZXCV
+spell_slot += Ignite Poison:ZXCV
+spell_slot += Iskenderun's Battlesphere:ZXCV
+spell_slot += Iskenderun's Mystic Blast:ZXCV
+spell_slot += Olgreb's Toxic Radiance:ZXCV
+spell_slot += Rending Blade:ZXCV
+# Level 5
+spell_slot += Detonation Catalyst:ZXCV
+spell_slot += Irradiate:ZXCV
+spell_slot += Summon Forest:ZXCV
+# Level 6
+spell_slot += Conjure Ball Lightning:ZXCV
+spell_slot += Eringya's Noxious Bog:ZXCV
+spell_slot += Fortress Blast:ZXCV
+spell_slot += Permafrost Eruption:ZXCV
+spell_slot += Plasma Beam:ZXCV
+spell_slot += Starburst:ZXCV
+# Level 7
+spell_slot += Ozocubu's Refrigeration:XCV
+spell_slot += Spellspark Servitor:XCV
+# Level 8
+spell_slot += Fulsome Fusillade:XCV
 spell_slot += Ignition:XCV
-spell_slot += Maxwell's Capacitive Coupling:XCV
-spell_slot += Chain Lightning:V
-spell_slot += Fire Storm:V
-spell_slot += Shatter:V
-spell_slot += Tornado:V
+# Level 9
+spell_slot += Chain Lightning:XCV
+spell_slot += Dragon's Call:XCV
+spell_slot += Polar Vortex:XCV
+spell_slot += Shatter:XCV
+
+# Summons and Forgecraft
+# Level 1
+spell_slot += Summon Small Mammal:zxc
+# Level 2
+spell_slot += Call Imp:zxc
+spell_slot += Construct Spike Launcher:zxc
+# Level 3
+spell_slot += Call Canine Familiar:zxc
+spell_slot += Launch Clockwork Bee:zxc
+spell_slot += Summon Ice Beast:zxc
+# Level 4
+spell_slot += Awaken Armour:zxcv
+spell_slot += Eringya's Surprising Crocodile:zxcv
+spell_slot += Forge Blazeheart Golem:zxcv
+spell_slot += Forge Lightning Spire:zxcv
+spell_slot += Summon Seismosaurus Egg:zxcv
+# Level 5
+spell_slot += Alistair's Walking Alembic:zxcv
+spell_slot += Summon Mana Viper:zxcv
+# Level 6
+spell_slot += Forge Monarch Bomb:zxcv
+spell_slot += Summon Cactus Giant:zxcv
+# Level 7
+spell_slot += Diamond Sawblades:xcv
+spell_slot += Malign Gateway:xcv
+spell_slot += Sphinx Sisters:xcv
+spell_slot += Summon Hydra:xcv
+# Level 8
+spell_slot += Summon Horrible Things:xcv
+
+# Unique-slot spells
+# Level 1
+spell_slot += Apportation:e
+# Level 2
+spell_slot += Blink:b
+spell_slot += Sublimation of Blood:j
+# Level 3 
+spell_slot += Ozocubu's Armour:a
+spell_slot += Passwall:n
+spell_slot += Swiftness:s
+# Level 4
+spell_slot += Animate Dead:f
+spell_slot += Cause Fear:Q
+spell_slot += Dispel Undead:q
+spell_slot += Leda's Liquefaction:g
+spell_slot += Martyr's Knell:A
+spell_slot += Passage of Golubria:w
+# Level 5
+spell_slot += Alistair's Intoxication:W
+spell_slot += Metabolic Englaciation:E
+spell_slot += Nazja's Percussive Tempering:t
+spell_slot += Silence:G
+spell_slot += Yara's Violent Unravelling:r
+# Level 6
+spell_slot += Death Channel:F
+spell_slot += Dispersal:d
+spell_slot += Forge Phalanx Beetle:S
+# Level 7
+spell_slot += Manifold Assault:m
+# Level 8
+spell_slot += Borgnjor's Revivification:K
+spell_slot += Discord:R
+spell_slot += Disjunction:D
+spell_slot += Maxwell's Capacitive Coupling:M
+# Level 9
+spell_slot += Death's Door:L
+spell_slot += Platinum Paragon:T
 
 # Default letters
 spell_slot += .*:yuiopYUIOP
+# Reserved letters: hHJklBN
 
 # Abilities
 ability_slot += Evoke Blink:B
