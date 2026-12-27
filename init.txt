@@ -1049,7 +1049,7 @@ ability_slot += End Transformation:T
 
 # To redo:
 # runrest_ignore_message, runrest_stop_message, interrupt_delay
-# spell_slot, consumable_shortcut, ability_slot, confirm_action
+# consumable_shortcut, ability_slot, confirm_action
 # unusual_monster_items, force_more_message, flash_screen_message
 # monster_alert, menu_colour, message_colour, note_items, note_monsters
 # mon_glyph, item_glyph
